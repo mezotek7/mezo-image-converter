@@ -1,0 +1,11 @@
+MEZO IMAGE CONVERTER / THIRD-PARTY NOTICES
+
+Browser and desktop runtime: Electron 45.8.2 (MIT) and Chromium. See LICENSE and LICENSES.chromium.html beside the executable. Sources: https://github.com/electron/electron/tree/v45.8.2 and https://chromium.googlesource.com/chromium/src/ .
+
+Image engine: Sharp 0.35.6 (Apache-2.0) and its Windows x64 package, including libvips 8.18.8. The bundled native package's notices are in README.md, LICENSE, and versions.json in this directory. GNU LGPL and GPL texts are included. Upstream sources and build recipes: https://github.com/lovell/sharp/tree/v0.35.6 and https://github.com/lovell/sharp-libvips and https://github.com/libvips/libvips/tree/v8.18.8 . The native libraries are unmodified dynamic libraries supplied with the official npm package. Corresponding provider package: https://www.npmjs.com/package/@img/sharp-win32-x64/v/0.35.6 . Individual codec license links and version pins appear in README.md and versions.json.
+
+UI: React and React DOM (MIT) and Lucide (ISC and MIT). The applicable license texts accompany this notice. Vite and TypeScript build the source and are not desktop runtime dependencies.
+
+Mezo project code and original artwork: Copyright (c) 2026 Hussein Gramon; MIT License. This does not alter third-party licenses.
+
+Cairo Variable (Arabic), SIL Open Font License 1.1, distributed offline as WOFF2. License: Cairo-OFL.txt. Source: https://github.com/Gue3bara/Cairo ; packaged WOFF2 from https://www.npmjs.com/package/@fontsource-variable/cairo/v/6.0.0 .

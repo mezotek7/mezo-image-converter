@@ -1,0 +1,35 @@
+appId: com.mezotek.imageconverter
+productName: Mezo Image Converter
+copyright: Copyright (c) 2026 Hussein Gramon.
+executableName: Mezo-Image-Converter
+asar: true
+asarUnpack:
+  - 'node_modules/@img/**'
+  - 'docs/**'
+files:
+  - 'dist/**'
+  - 'src/main/**'
+  - 'src/preload/**'
+  - 'docs/**'
+  - 'build/icon.png'
+  - 'package.json'
+extraFiles:
+  - from: LICENSE
+    to: LICENSE-MEZO.txt
+directories:
+  output: release
+  buildResources: build
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch: x64
+    - target: portable
+      arch: x64
+nsis:
+  artifactName: Mezo-Image-Converter-${version}-${arch}-Setup.${ext}
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+portable:
+  artifactName: Mezo-Image-Converter-${version}-${arch}-Portable.${ext}

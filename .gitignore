@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+artifacts/
+
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log

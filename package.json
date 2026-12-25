@@ -1,0 +1,35 @@
+{
+  "name": "mezo-image-converter",
+  "version": "0.2.1",
+  "description": "Offline image conversion for Windows",
+  "main": "src/main/index.cjs",
+  "scripts": {
+    "test": "node --test tests/engine.test.cjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "electron .",
+    "test:ui": "xvfb-run -a node tests/ui.cjs",
+    "win": "electron-builder --win --x64 --dir",
+    "dist:win": "electron-builder --win --x64",
+    "test:phase5": "xvfb-run -a node tests/phase5-ui.cjs",
+    "test:appearance": "xvfb-run -a node tests/appearance.cjs"
+  },
+  "keywords": [],
+  "author": "Hussein Gramon",
+  "license": "MIT",
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  },
+  "productName": "Mezo Image Converter"
+}

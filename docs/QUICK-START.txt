@@ -1,0 +1,7 @@
+MEZO IMAGE CONVERTER | WINDOWS X64 TRIAL
+
+1. Open the approved release's Setup file, click Install, and then click Finish. It installs for the current Windows account.
+2. Open Mezo Image Converter from the Start menu. To remove it, choose Mezo Image Converter in Windows Settings > Apps.
+3. For a no-install ZIP, extract the whole ZIP into a new folder and open Mezo-Image-Converter.exe from that folder. Keep the files together.
+
+Windows 10/11 x64 is the intended target. Do not disable Windows security to run an unsigned build.
